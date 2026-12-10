@@ -34,7 +34,7 @@ libcurl:
 libgdal_core:
 - '3.13'
 libpq:
-- '18'
+- '19'
 libxml2_devel:
 - '2.15'
 macos_machine:
